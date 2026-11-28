@@ -1,0 +1,1 @@
+"""Company recommendation application package."""
