@@ -2,7 +2,7 @@
 
 ## Tools Used
 
-- ChatGPT — learning the requirements, implementation planning, code explanations and troubleshooting.
+- Claude, Copilot, ChatGPT — learning the requirements, implementation planning, code explanations and troubleshooting.
 
 ## How AI Helped
 
